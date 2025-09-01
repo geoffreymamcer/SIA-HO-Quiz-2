@@ -1,18 +1,23 @@
 {
-  "dependencies": {
-    "express": "^5.1.0",
-    "type": "module"
-  },
   "name": "backend",
   "version": "1.0.0",
-  "main": "server.js",
-  "devDependencies": {},
+  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/geoffreymamcer/SIA-HO-Quiz-2.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": ""
+  "bugs": {
+    "url": "https://github.com/geoffreymamcer/SIA-HO-Quiz-2/issues"
+  },
+  "homepage": "https://github.com/geoffreymamcer/SIA-HO-Quiz-2#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
 }
